@@ -31,3 +31,23 @@ Se utilizará Okta System Log para auditar las operaciones, investigar posibles 
 El objetivo será demostrar cómo una organización puede gestionar el ciclo de vida de sus empleados de forma centralizada, reducir la acumulación de privilegios y evitar que permanezcan activas cuentas de usuarios que ya no pertenecen a la empresa.
 
 **Escenario ficticio:** Amador Rivas ha perdido su empleo, su despacho y su sueldo. Lo que todavía no sabemos es si también ha perdido todos sus accesos corporativos. El departamento IAM tendrá que asegurarse de que la maceta es lo único que queda de su paso por el banco.
+
+## 2. Objetivos técnicos
+
+El objetivo de este laboratorio es implementar y verificar un proceso de gestión del ciclo de vida de las identidades mediante Okta, utilizando el modelo **Joiner-Mover-Leaver (JML)** y una integración de aprovisionamiento basada en SCIM 2.0.
+
+Para ello, se establecen los siguientes objetivos:
+
+1. **Lifecycle Management:** gestionar las distintas etapas del ciclo de vida de una identidad, desde su incorporación hasta su salida de la organización.
+2. **SCIM 2.0 Provisioning:** configurar una integración que permita automatizar la creación, actualización y desactivación de cuentas en un sistema externo.
+3. **Joiner:** incorporar una identidad y automatizar la asignación de aplicaciones mediante atributos, grupos y Group Rules.
+4. **Attribute Mapping:** configurar la correspondencia entre los atributos de Universal Directory y los perfiles de la aplicación externa.
+5. **Mover:** modificar los atributos profesionales del usuario, actualizar sus accesos y comprobar la retirada de permisos que ya no necesita.
+6. **Suspensión temporal:** analizar el comportamiento de las asignaciones, los accesos y las cuentas externas durante la suspensión y posterior recuperación de una identidad.
+7. **Leaver y Deprovisioning:** desactivar una identidad y verificar las consecuencias sobre las aplicaciones asignadas y las cuentas aprovisionadas.
+8. **Reactivación:** comprobar qué accesos y asignaciones se recuperan al reactivar una identidad previamente desactivada.
+9. **Auditoría y troubleshooting:** investigar las operaciones del ciclo de vida mediante System Log y contrastar los resultados con el estado del sistema de destino.
+
+Se prestará especial atención a la diferencia entre el estado de una identidad en Okta y el de sus cuentas en aplicaciones externas, así como a los riesgos derivados de una retirada incompleta de accesos.
+
+El laboratorio buscará validar los procesos mediante pruebas funcionales y evidencias obtenidas tanto en Okta como en el servicio de destino.
