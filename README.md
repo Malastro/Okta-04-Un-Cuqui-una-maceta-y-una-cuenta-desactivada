@@ -1,5 +1,11 @@
 # Okta 04 — Un Cuqui, una maceta y una cuenta desactivada
 
+## Resumen
+
+- **Problema:** Desactivar una cuenta en Okta no garantiza que se desactiven sus cuentas en otras aplicaciones.
+- **Solución prevista:** Ciclo de altas, cambios y bajas en Okta, con aprovisionamiento SCIM 2.0 hacia una aplicación externa.
+- **Resultado:** Todavía no hay. El laboratorio está **en desarrollo** y por ahora solo contiene el planteamiento.
+
 ## 1. Descripción del proyecto
 
 Este laboratorio está inspirado en el episodio 3x01 de *La que se avecina*: **«Un delfín, dos huevones y un moroso muerto»**.
