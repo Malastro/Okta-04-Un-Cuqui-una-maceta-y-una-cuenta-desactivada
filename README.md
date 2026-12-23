@@ -8,7 +8,7 @@
 
 ## 1. Descripción del proyecto
 
-Este laboratorio está inspirado en el episodio 3x01 de *La que se avecina*: **«Un delfín, dos huevones y un moroso muerto»**.
+Este laboratorio está inspirado en el episodio 3x01 de *La que se avecina*.
 
 Amador Rivas decide reincorporarse a su puesto de trabajo en el banco antes de finalizar su baja de paternidad. Sin embargo, cuando llega a la sucursal, descubre que ha sido despedido y que su puesto de trabajo ha sido ocupado por una maceta.
 
